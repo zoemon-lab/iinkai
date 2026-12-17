@@ -1,0 +1,27 @@
+{
+  "name": "イインカイ｜委員会の計画・記録・当番",
+  "short_name": "イインカイ",
+  "description": "委員会：名前・担当の先生・活動場所・ねらい。委員：学年・組・名前・役職（委員長・副委員長・書記など）、名簿の貼り付け。年間計画：4月〜3月の月ごとの活動（ひな形：保健・図書・放送・美化・給食・体育・生活・広報）。記録：日付・議題・話し合った",
+  "id": "/iinkai/",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "any",
+  "background_color": "#f4f6f8",
+  "theme_color": "#0d9488",
+  "lang": "ja",
+  "icons": [
+    {
+      "src": "icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any maskable"
+    },
+    {
+      "src": "icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any maskable"
+    }
+  ]
+}
